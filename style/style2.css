@@ -1,3 +1,14 @@
+.ContainerCarrossel {
+  margin: 10px;
+  border-radius: 10px;
+}
+.ImgCarrossel {
+  height: 450px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 10px;
+}
+
 .img1{
     width: 100px;
     height: 100px;
@@ -9,5 +20,20 @@
 }
 .container{
 
+gap: 200px;
 }
-..container2
+
+.box{
+    background-color: aqua;
+    border: solid 1px black;
+    height: 600px;
+    width: 200px;
+  
+
+}
+
+
+
+.containerFooter{
+    border: solid 1px black;
+}
