@@ -3,308 +3,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="/style/style2.css">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="/favicon/icons8-favicon-94.png" type="image/x-icon">
     <title>Futebol</title>
 </head>
 <body>
-    <!-- Aqui Vemos um Navbar com algumas das funções desse App -->
- <div class="ContainerNav">
-    <nav class="navbar navbar-expand-lg bg-body-tertiary" >
+    <!-- ======== NAVBAR ======== -->
+    <nav class="navbar navbar-expand-lg">
       <div class="container">
-        <a class="navbar-brand" href="index.html"><img  class="img1"  src="img/ESPN_logos.png" alt=""></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
+        <a class="navbar-brand" href="index.html"><img class="img1" src="img/ESPN_logos.png" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a   class="button"  class="nav-link active" aria-current="page" href="index2.html">Futebol</a>
-            </li>
-            <li class="nav-item">
-              <a   class="button"    class="nav-link" href="index3.html">NFL</a>
-            </li>
-            <li class="nav-item">
-              <a    class="button"  class="nav-link" href="index4.html">NBA</a>
-            </li>
-            <li class="nav-item">
-              <a    class="button" class="nav-link" href="index5.html">F1</a>
-            </li>
-        
-            <li class="nav-item">
-              
-            </li>
+        <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item"><a class="button nav-link active" href="index2.html">Futebol</a></li>
+            <li class="nav-item"><a class="button nav-link" href="index3.html">NFL</a></li>
+            <li class="nav-item"><a class="button nav-link" href="index4.html">NBA</a></li>
+            <li class="nav-item"><a class="button nav-link" href="index5.html">F1</a></li>
           </ul>
-          <form class="d-flex" role="search">
-            <input
-              class="form-control me-2"
-              type="search"
-              placeholder="Search"
-              aria-label="Search"
-            />
-            <button class="btn btn-outline-success" type="submit">
-              Search
-            </button>
-            <div>
-                <img   class="img2" src="img/pp3.png" alt="">
-            </div>
+          <form class="d-flex ms-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+            <div><img class="img2 ms-2" src="img/pp3.png" alt=""></div>
           </form>
         </div>
       </div>
     </nav>
-    </div>
-<!-- começa o Carrosel -->
-  <div class="ContainerPrincipal">
-<div class="ContainerCarrossel">
-    <div id="carouselCaptions" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-indicators">
-        <button
-          type="button"
-          data-bs-target="#carouselCaptions"
-          data-bs-slide-to="0"
-          class="active"
-          aria-current="true"
-          aria-label="Slide 1"
-        ></button>
-        <button
-          type="button"
-          data-bs-target="#carouselCaptions"
-          data-bs-slide-to="1"
-          aria-label="Slide 2"
-        ></button>
-        <button
-          type="button"
-          data-bs-target="#carouselCaptions"
-          data-bs-slide-to="2"
-          aria-label="Slide 3"
-        ></button>
+
+    <!-- ======== CARROSSEL ======== -->
+    <div class="ContainerCarrossel">
+      <div id="carouselCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/ft1.webp" class="d-block w-100 ImgCarrossel" alt="">
+          </div>
+          <div class="carousel-item">
+            <img src="img/ft2.jpg" class="d-block w-100 ImgCarrossel" alt="">
+          </div>
+          <div class="carousel-item">
+            <img src="img/ft3.webp" class="d-block w-100 ImgCarrossel" alt="">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaptions" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselCaptions" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
       </div>
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <img
-            src="img/tela de body.png"
-            class="d-block w-100 ImgCarrossel"
-            alt="..."
-          />
-          <div class="carousel-caption d-none d-md-block">
-           
-          </div>
-        </div>
-        <div class="carousel-item">
-          <img
-            src="img/tela de body.png"
-            class="d-block w-100 ImgCarrossel"
-            alt="..."
-          />
-          <div class="carousel-caption d-none d-md-block">
-           
-          </div>
-        </div>
-        <div class="carousel-item">
-          <img
-            src="img/tela de body.png"
-            class="d-block w-100 ImgCarrossel"
-            alt="..."
-          />
-          <div class="carousel-caption d-none d-md-block">
-           
+    </div>
+
+    <!-- ======== CARDS PRINCIPAIS ======== -->
+    <div class="ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
+      <!-- Card 1 -->
+      <div class="box2">
+        <div class="card" style="width: 50rem;">
+          <img src="img/ft4.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <p class="card-text">Antoine Semenyo está sendo observado pelo Liverpool F.C., enquanto o AFC Bournemouth pede mais de £75 milhões para liberá-lo.</p>
           </div>
         </div>
       </div>
-      <button
-        class="carousel-control-prev"
-        type="button"
-        data-bs-target="#carouselCaptions"
-        data-bs-slide="prev"
-      >
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button
-        class="carousel-control-next"
-        type="button"
-        data-bs-target="#carouselCaptions"
-        data-bs-slide="next"
-      >
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
-    </div>
-    <!-- Inicia o as informações -->
-<div class="ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
-  <div>
-<!--Aqui se inicia o segundo quadrado -->  <div class="box2"><div class="card" style="width: 50rem;">
-  <img src="img/tela de body.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-  </div>
-</div></div>
-  </div>
-  <div>
-  <!-- Aqui se inicia o terceiro quadrado -->  <div class="box3"><div class="card" style="width: 18rem;">
-  <img src="img/tela de body.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-  </div>
-</div></div>
-  <!-- Aqui se inicia o Quarto quadrado--> <div class="containerS ContainerCards2 justify-content-center gap-3 mt-4 mb-4">
-    <div class="box4"><div class="card" style="width: 18rem;">
-  <img src="img/tela de body.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-  </div>
-</div></div>
-  </div>
-  </div>
-</div>
-</div>
-<!-- Agora Vamos para os Quadrados de Baixo -->
-<div class="ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
-  <!-- Aqui se inicia o Quinto quadrado-->  <div class="box5"><div class="card mb-3" style="max-width: 600px;">
-  <div class="row g-0">
-    <div class="col-md-4">
-      <img src="img/tela de body.png" class="img-fluid rounded-start" alt="...">
-    </div>          
-    <div class="col-md-8">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+
+      <div>
+        <!-- Card 2 -->
+      <div class="box3">
+        <div class="card" style="width: 18rem;">
+          <img src="img/ft5.jpg" class="card-img-top" alt="">
+          <div class="card-body">
+            <p class="card-text">Lesão grave para Kevin De Bruyne: o meio-campista do Manchester City F.C. vai ficar fora por vários meses devido a uma lesão no músculo da coxa.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="box4">
+        <div class="card" style="width: 18rem;">
+          <img src="img/ft6.webp" class="card-img-top" alt="">
+          <div class="card-body">
+            <p class="card-text">Olympique Lyonnais venceu em casa por 2-1 contra o RC Strasbourg Alsace, com gol no minuto final após o adversário ficar com 10 jogadores.</p>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div></div>
-   <!-- Aqui se inicia o Sexto quadrado--> <div class="box6"><div class="card mb-3" style="max-width: 600px;">
-  <div class="row g-0">
-    <div class="col-md-4">
-      <img src="img/tela de body.png" class="img-fluid rounded-start" alt="...">
-    </div>
-    <div class="col-md-8">
-      <div class="card-body">
-        <h5 class="card-title">Card title</h5>
-        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      </div>
+
+    <!-- ======== CARDS DEITADOS ======== -->
+    <div class="ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
+      <!-- Card 4 -->
+      <div class="box5">
+        <div class="card mb-3" style="max-width: 600px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/ft7.webp" class="img-fluid rounded-start" alt="">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">transferências</h5>
+                <p class="card-text">Os rumores de transferências mais recentes: acompanhe o “Transfer Centre LIVE” com as negociações mais quentes no futebol europeu.</p>
+                <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="box6">
+        <div class="card mb-3" style="max-width: 600px;">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/ft1.webp" class="img-fluid rounded-start" alt="">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Data Fifa</h5>
+                <p class="card-text">Atualização sobre a seleção da Seleção Inglesa de Futebol: o goleiro Nick Pope ainda está em disputa por vaga na convocação para a Copa do Mundo FIFA 2026.</p>
+                <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div></div>
-  </div>
-</div>
-<!-- Aqui se inicia o Footer -->
-<footer>
-<div class="containerFooter">
+
+    <!-- ======== FOOTER COMPLETO ======== -->
+    <footer>
+      <div class="containerFooter">
         <div class="row">
-            <div class="col">
-                <h5>Políticas de Reembolso
-                </h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Meus Pedidos</a></li>
-                    <li><a class="link-secundary" href="">Acompanhar Cadastro </a></li>
-                    <li><a class="link-secundary" href="">Cadastro</a></li>
-                    <li><a class="link-secundary" href="">Venda de Produtos</a></li>
-                </ul>
-                <h5>Formas de Pagamento</h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Boleto Bancário</a></li>
-                    <li><a class="link-secundary" href="">Cartão de Crédito</a></li>
-                    <li><a class="link-secundary" href="">Pix</a></li>
-                    <li><a class="link-secundary" href="">Vale Presente</a></li>
-            </div>
-            <div class="col">
-                <h5>Institucional</h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Quem Somos</a></li>
-                    <li><a class="link-secundary" href="">Trabalhe Conosco</a></li>
-                    <li><a class="link-secundary" href="">Política de Privacidade</a></li>
-                    <li><a class="link-secundary" href="">Programa de Integridade</a></li>
-                </ul>
-                <h5>Ajuda e Contato</h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Fale Conosco</a></li>
-                    <li><a class="link-secundary" href="">Dúvidas Frequentes</a></li>
-                    <li><a class="link-secundary" href="">Prazos de Entrega</a></li>
-                    <li><a class="link-secundary" href="">Trocas e Devoluções</a></li>
-                </ul>
-            </div>
-            <div class="col">
-                <h5>Minha Conta</h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Meus Pedidos</a></li>
-                    <li><a class="link-secundary" href="">Meus Dados</a></li>
-                    <li><a class="link-secundary" href="">Meus Endereços</a></li>
-                    <li><a class="link-secundary" href="">Meus Cupons</a></li>
-                </ul>
-                <h5>Social</h5>
-                <ul class="list-unstyled">
-                    <li><a class="link-secundary" href="">Instagram</a></li>
-                    <li><a class="link-secundary" href="">Facebook</a></li>
-                    <li><a class="link-secundary" href="">Twitter</a></li>
-                    <li><a class="link-secundary" href="">YouTube</a></li>
-                </ul>
-            </div>
-            <div class="col">
-                <h5>Redes Sociais</h5>
-                <ul class="list-unstyled d-flex">
-                    <li><a class="link-secundary" href="https://www.facebook.com/?locale=pt_BR"><img src="./favicon/icons8-facebook-48.png" alt=""></a></li>
-                    <li><a class="link-secundary" href="https://www.instagram.com/"><img src="./favicon/icons8-instagram-48.png" alt=""></a></li>
-                    <li><a class="link-secundary" href="https://x.com/"><img src="./favicon/icons8-twitter-48.png" alt=""></a></li>
-                    <li><a class="link-secundary" href="https://www.youtube.com/"><img src="./favicon/icons8-youtube-48.png" alt=""></a></li>
-               
-            </div>
+          <!-- Coluna 1 -->
+          <div class="col">
+            <h5>Políticas de Reembolso</h5>
+            <ul class="list-unstyled">
+              <li><a href="">Meus Pedidos</a></li>
+              <li><a href="">Acompanhar Cadastro</a></li>
+              <li><a href="">Cadastro</a></li>
+              <li><a href="">Venda de Produtos</a></li>
+            </ul>
+            <h5>Formas de Pagamento</h5>
+            <ul class="list-unstyled">
+              <li><a href="">Boleto Bancário</a></li>
+              <li><a href="">Cartão de Crédito</a></li>
+              <li><a href="">Pix</a></li>
+              <li><a href="">Vale Presente</a></li>
+            </ul>
+          </div>
+
+          <!-- Coluna 2 -->
+          <div class="col">
+            <h5>Institucional</h5>
+            <ul class="list-unstyled">
+              <li><a href="">Quem Somos</a></li>
+              <li><a href="">Trabalhe Conosco</a></li>
+              <li><a href="">Política de Privacidade</a></li>
+              <li><a href="">Programa de Integridade</a></li>
+            </ul>
+            <h5>Ajuda e Contato</h5>
+            <ul class="list-unstyled">
+              <li><a href="">Fale Conosco</a></li>
+              <li><a href="">Dúvidas Frequentes</a></li>
+              <li><a href="">Prazos de Entrega</a></li>
+              <li><a href="">Trocas e Devoluções</a></li>
+            </ul>
+          </div>
+
+       
+
+          <!-- Coluna 4 -->
+          <div class="col">
+            <h5>Redes Sociais</h5>
+            <ul class="list-unstyled d-flex gap-2">
+              <li><a href="https://www.facebook.com/?locale=pt_BR"><img src="./favicon/icons8-facebook-48.png" alt=""></a></li>
+              <li><a href="https://www.instagram.com/"><img src="./favicon/icons8-instagram-96.png" alt=""></a></li>
+              <li><a href="https://x.com/"><img src="./favicon/icons8-tiktok-96.png" alt=""></a></li>
+              <li><a href="https://www.youtube.com/"><img src="./favicon/icons8-whatsapp-logo-94.png" alt=""></a></li>
+            </ul>
+          </div>
         </div>
-    </div>
-   </footer>
+      </div>
+    </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+            
+           <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>

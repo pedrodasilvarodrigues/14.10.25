@@ -3,123 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="/style/style3.css">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="/favicon/icons8-favicon-94.png" type="image/x-icon">
     <title>NFL</title>
 </head>
 <body>
-    <!-- Aqui Vemos um Navbar com algumas das funções desse App -->
- <div class="ContainerNav">
-    <nav class="navbar navbar-expand-lg bg-body-tertiary" >
-      <div class="container">
-        <a class="navbar-brand" href="index.html"><img  class="img1"  src="img/ESPN_logos.png" alt=""></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a   class="button"  class="nav-link active" aria-current="page" href="index2.html">Futebol</a>
-            </li>
-            <li class="nav-item">
-              <a   class="button"    class="nav-link" href="index3.html">NFL</a>
-            </li>
-            <li class="nav-item">
-              <a    class="button"  class="nav-link" href="index4.html">NBA</a>
-            </li>
-            <li class="nav-item">
-              <a    class="button" class="nav-link" href="index5.html">F1</a>
-            </li>
-        
-            <li class="nav-item">
-              
-            </li>
-          </ul>
-          <form class="d-flex" role="search">
-            <input
-              class="form-control me-2"
-              type="search"
-              placeholder="Search"
-              aria-label="Search"
-            />
-            <button class="btn btn-outline-success" type="submit">
-              Search
-            </button>
-            <div>
-                <img   class="img2" src="img/pp3.png" alt="">
+    <!--  Navbar -->
+    <div class="ContainerNav">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img class="img1" src="img/ESPN_logos.png" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <!-- Menu principal -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="button nav-link active" aria-current="page" href="index2.html">Futebol</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="button nav-link" href="index3.html">NFL</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="button nav-link" href="index4.html">NBA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="button nav-link" href="index5.html">F1</a>
+                        </li>
+                    </ul>
+
+                    <!-- Pesquisa e avatar -->
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Search">
+                        <button class="btn btn-outline-success" type="submit">Pesquisar</button>
+                        <div>
+                            <img class="img2" src="img/pp3.png" alt="">
+                        </div>
+                    </form>
+                </div>
             </div>
-          </form>
+        </nav>
+    </div>
+
+    <!--  Cards Principais -->
+    <div class="container ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
+        <!-- Card 1 -->
+        <div>
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/fa1.webp" class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                        
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/fa2.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/fa3.jpg" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
         </div>
-      </div>
-    </nav>
+
+        <!-- Card 2 -->
+        <div>
+            <div class="card" style="width: 15rem;">
+                <img src="img/fa4.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <p class="card-text">O portal da liga informa múltiplas notícias: trocas de jogadores, lesões de QB, urgência em equipes após derrotas.</p>
+                </div>
+            </div>
+
+           
+        </div>
     </div>
-<div class="container ContainerCards2 d-flex justify-content-center gap-3 mt-4 mb-4">
- <!--Aqui se inicia o primeiro quadrado --><div class="box1"><div id="carouselExampleCaptions" class="carousel slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" class="active" aria-current="true" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="img/tela de body.png" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>First slide label</h5>
-        <p>Some representative placeholder content for the first slide.</p>
-      </div>
+
+    <!--  Cards Inferiores = -->
+    <div class="container ContainerCards4 d-flex justify-content-center gap-3 mt-4 mb-4">
+        <div class="card" style="width: 18rem;">
+            <img src="img/fa5.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <p class="card-text">Josh Allen, quarterback do Buffalo Bills, reivindicou um recorde único para touchdowns na liga.</p>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="img/fa6.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <p class="card-text">A liga NFL assinou um acordo inédito com a emissora britânica Channel 5 para transmissão free-to-air no Reino Unido</p>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="img/fa9.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+                <p class="card-text">O anúncio da parceria da marca Lululemon com a NFL para lançar uma coleção exclusiva de roupas com logos dos 32 times.</p>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="img/fa8.png" class="card-img-top" alt="...">
+            <div class="card-body">
+                <p class="card-text">No calendário internacional da NFL para 2025, partidas em Londres e Dublin ganham destaque — como o confronto entre Los Angeles Rams e Jacksonville Jaguars no Wembley.</p>
+            </div>
+        </div>
     </div>
-    <div class="carousel-item">
-      <img src="img/tela de body.png" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-      
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="img/pp2.png" class="d-block w-100" alt="...">
-      <div class="carousel-caption d-none d-md-block">
-       
-      </div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div></div>
-    <div>
-     <!--Aqui se inicia o segundo quadrado --><div class="box2"><div class="card" style="width: 25rem;">
-  <img src="img/tela de body.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-  </div>
-</div>
-     </div>
-    <!--Aqui se inicia o terceiro quadrado --><div class="box3 gap-3 mt-4 mb-4"><div class="card" style="width: 25rem;">
-  <img src="img/tela de body.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-  </div>
-</div></div>
-    </div>
-</div>
-<!-- Agora Vamos começar o os quadros de baixo -->
- <div>
-    <div class="box1">box1</div>
-    <div class="box2">box2</div>
-    <div class="box3">box3</div>
-    <div class="box4">box4</div>
- </div>
-    
+
+    <!--  Footer  -->
+    <footer>
+        <div class="containerFooter bg-light p-4">
+            <div class="row">
+                <!-- Coluna 1 -->
+                <div class="col-md-3">
+                    <h5>Políticas de Reembolso</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="link-secondary" href="">Meus Pedidos</a></li>
+                        <li><a class="link-secondary" href="">Acompanhar Cadastro</a></li>
+                        <li><a class="link-secondary" href="">Cadastro</a></li>
+                        <li><a class="link-secondary" href="">Venda de Produtos</a></li>
+                    </ul>
+                    <h5>Formas de Pagamento</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="link-secondary" href="">Boleto Bancário</a></li>
+                        <li><a class="link-secondary" href="">Cartão de Crédito</a></li>
+                        <li><a class="link-secondary" href="">Pix</a></li>
+                        <li><a class="link-secondary" href="">Vale Presente</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div class="col-md-3">
+                    <h5>Institucional</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="link-secondary" href="">Quem Somos</a></li>
+                        <li><a class="link-secondary" href="">Trabalhe Conosco</a></li>
+                        <li><a class="link-secondary" href="">Política de Privacidade</a></li>
+                        <li><a class="link-secondary" href="">Programa de Integridade</a></li>
+                    </ul>
+                    <h5>Ajuda e Contato</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="link-secondary" href="">Fale Conosco</a></li>
+                        <li><a class="link-secondary" href="">Dúvidas Frequentes</a></li>
+                        <li><a class="link-secondary" href="">Prazos de Entrega</a></li>
+                        <li><a class="link-secondary" href="">Trocas e Devoluções</a></li>
+                    </ul>
+                </div>
+
+        
+
+                <!-- Coluna 4 -->
+                <div class="col-md-3">
+                    <h5>Redes Sociais</h5>
+                    <ul class="list-unstyled d-flex gap-2">
+                        <li><a class="link-secondary" href="https://www.facebook.com/?locale=pt_BR"><img src="./favicon/icons8-facebook-48.png" alt=""></a></li>
+                        <li><a class="link-secondary" href="https://www.instagram.com/"><img src="./favicon/icons8-instagram-96.png" alt=""></a></li>
+                        <li><a class="link-secondary" href="https://x.com/"><img src="./favicon/icons8-tiktok-96.png" alt=""></a></li>
+                        <li><a class="link-secondary" href="https://www.youtube.com/"><img src="./favicon/icons8-whatsapp-logo-94.png" alt=""></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-yNNuVjJ2sI1Q4/ET9xLqvxTpsETC5ZJMS8Y1eHea/TfLpK01L7QmU3Jx0c6+lN8K" crossorigin="anonymous"></script>
+</body>
+</html>
+
